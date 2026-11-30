@@ -1,8 +1,8 @@
 {
   "performance_schema_version": 6,
   "tracking_schema_version": 2,
-  "generated_at": 1796010809,
-  "generated_at_iso": "2026-11-30T03:53:29+00:00",
+  "generated_at": 1796049731,
+  "generated_at_iso": "2026-11-30T14:42:11+00:00",
   "measurement_source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
   "future_leakage_policy": "Use only 1m candle closes whose close timestamp is at or before each target; never use a future candle close.",
   "signal_types": [
@@ -31,20 +31,20 @@
   "event_count": 170,
   "historical_fetch_summary": {
     "symbols_requested": 77,
-    "symbols_with_data": 6,
-    "symbols_without_data": 71,
-    "symbols_with_complete_coverage": 2,
+    "symbols_with_data": 5,
+    "symbols_without_data": 72,
+    "symbols_with_complete_coverage": 1,
     "symbols_with_incomplete_coverage": 4,
     "symbols_failed": 0,
     "symbols_pagination_incomplete": 0,
     "status_counts": {
-      "no_data": 71,
-      "ok": 2,
+      "no_data": 72,
+      "ok": 1,
       "pagination_end_no_data": 4
     },
-    "fallback_used": 71,
-    "total_attempts": 203,
-    "total_candles": 27223,
+    "fallback_used": 72,
+    "total_attempts": 200,
+    "total_candles": 24583,
     "symbols_with_internal_gaps": 0,
     "total_internal_gaps": 0,
     "estimated_missing_minutes": 0,
@@ -458,19 +458,19 @@
       "requested_minutes": 71254,
       "expected_candles": 71254,
       "method": "paged_from_to",
-      "attempts": 16,
+      "attempts": 15,
       "fallback_used": false,
-      "returned_candles": 7213,
+      "returned_candles": 6613,
       "coverage_complete": false,
       "status": "pagination_end_no_data",
       "errors": [
-        "page 15: short page (216 candles); continuing to verify historical coverage"
+        "page 14: short page (116 candles); continuing to verify historical coverage"
       ],
-      "pages_used": 16,
+      "pages_used": 15,
       "pagination_limit_reached": false,
-      "observed_candles": 7213,
+      "observed_candles": 6613,
       "estimated_expected_candles": 71254,
-      "candle_count_coverage_pct": 10.12,
+      "candle_count_coverage_pct": 9.28,
       "internal_gap_count": 0,
       "estimated_missing_minutes": 0,
       "max_gap_seconds": 60,
@@ -858,19 +858,19 @@
       "requested_minutes": 68211,
       "expected_candles": 68211,
       "method": "paged_from_to",
-      "attempts": 12,
+      "attempts": 11,
       "fallback_used": false,
-      "returned_candles": 5374,
+      "returned_candles": 4774,
       "coverage_complete": false,
       "status": "pagination_end_no_data",
       "errors": [
-        "page 11: short page (377 candles); continuing to verify historical coverage"
+        "page 10: short page (277 candles); continuing to verify historical coverage"
       ],
-      "pages_used": 12,
+      "pages_used": 11,
       "pagination_limit_reached": false,
-      "observed_candles": 5374,
+      "observed_candles": 4774,
       "estimated_expected_candles": 68211,
-      "candle_count_coverage_pct": 7.88,
+      "candle_count_coverage_pct": 7.0,
       "internal_gap_count": 0,
       "estimated_missing_minutes": 0,
       "max_gap_seconds": 60,
@@ -1233,19 +1233,19 @@
       "requested_minutes": 54444,
       "expected_candles": 54444,
       "method": "paged_from_to",
-      "attempts": 10,
+      "attempts": 9,
       "fallback_used": false,
-      "returned_candles": 4302,
+      "returned_candles": 3702,
       "coverage_complete": false,
       "status": "pagination_end_no_data",
       "errors": [
-        "page 9: short page (305 candles); continuing to verify historical coverage"
+        "page 8: short page (205 candles); continuing to verify historical coverage"
       ],
-      "pages_used": 10,
+      "pages_used": 9,
       "pagination_limit_reached": false,
-      "observed_candles": 4302,
+      "observed_candles": 3702,
       "estimated_expected_candles": 54444,
-      "candle_count_coverage_pct": 7.9,
+      "candle_count_coverage_pct": 6.8,
       "internal_gap_count": 0,
       "estimated_missing_minutes": 0,
       "max_gap_seconds": 60,
@@ -1658,19 +1658,19 @@
       "requested_minutes": 36938,
       "expected_candles": 36938,
       "method": "paged_from_to",
-      "attempts": 21,
+      "attempts": 20,
       "fallback_used": false,
-      "returned_candles": 9854,
+      "returned_candles": 9254,
       "coverage_complete": false,
       "status": "pagination_end_no_data",
       "errors": [
-        "page 20: short page (357 candles); continuing to verify historical coverage"
+        "page 19: short page (257 candles); continuing to verify historical coverage"
       ],
-      "pages_used": 21,
+      "pages_used": 20,
       "pagination_limit_reached": false,
-      "observed_candles": 9854,
+      "observed_candles": 9254,
       "estimated_expected_candles": 36938,
-      "candle_count_coverage_pct": 26.68,
+      "candle_count_coverage_pct": 25.05,
       "internal_gap_count": 0,
       "estimated_missing_minutes": 0,
       "max_gap_seconds": 60,
@@ -1932,21 +1932,23 @@
       "requested_end": 1795439264,
       "requested_minutes": 240,
       "expected_candles": 240,
-      "method": "paged_from_to",
-      "attempts": 1,
-      "fallback_used": false,
-      "returned_candles": 240,
-      "coverage_complete": true,
-      "status": "ok",
-      "errors": [],
+      "method": "paged_countback",
+      "attempts": 2,
+      "fallback_used": true,
+      "returned_candles": 0,
+      "coverage_complete": false,
+      "status": "no_data",
+      "errors": [
+        "Normal request returned no_data; trying countback"
+      ],
       "pages_used": 1,
       "pagination_limit_reached": false,
-      "observed_candles": 240,
+      "observed_candles": 0,
       "estimated_expected_candles": 240,
-      "candle_count_coverage_pct": 100.0,
+      "candle_count_coverage_pct": 0.0,
       "internal_gap_count": 0,
       "estimated_missing_minutes": 0,
-      "max_gap_seconds": 60,
+      "max_gap_seconds": 0,
       "largest_gaps": []
     },
     "TAOUSDT": {
@@ -26270,80 +26272,66 @@
       "outcome": {
         "checkpoints": {
           "5m": {
-            "available": true,
+            "available": false,
             "target_timestamp": 1795425164,
             "target_timestamp_iso": "2026-11-23T09:12:44+00:00",
             "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-            "actual_timestamp": 1795425120,
-            "actual_timestamp_iso": "2026-11-23T09:12:00+00:00",
-            "price": 1.5484,
-            "change_pct": 0.23303987571206938
+            "censored": true,
+            "censor_reason": "no_fresh_close_near_target"
           },
           "15m": {
-            "available": true,
+            "available": false,
             "target_timestamp": 1795425764,
             "target_timestamp_iso": "2026-11-23T09:22:44+00:00",
             "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-            "actual_timestamp": 1795425720,
-            "actual_timestamp_iso": "2026-11-23T09:22:00+00:00",
-            "price": 1.5484,
-            "change_pct": 0.23303987571206938
+            "censored": true,
+            "censor_reason": "no_fresh_close_near_target"
           },
           "30m": {
-            "available": true,
+            "available": false,
             "target_timestamp": 1795426664,
             "target_timestamp_iso": "2026-11-23T09:37:44+00:00",
             "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-            "actual_timestamp": 1795426620,
-            "actual_timestamp_iso": "2026-11-23T09:37:00+00:00",
-            "price": 1.5484,
-            "change_pct": 0.23303987571206938
+            "censored": true,
+            "censor_reason": "no_fresh_close_near_target"
           },
           "1h": {
-            "available": true,
+            "available": false,
             "target_timestamp": 1795428464,
             "target_timestamp_iso": "2026-11-23T10:07:44+00:00",
             "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-            "actual_timestamp": 1795428420,
-            "actual_timestamp_iso": "2026-11-23T10:07:00+00:00",
-            "price": 1.5484,
-            "change_pct": 0.23303987571206938
+            "censored": true,
+            "censor_reason": "no_fresh_close_near_target"
           },
           "2h": {
-            "available": true,
+            "available": false,
             "target_timestamp": 1795432064,
             "target_timestamp_iso": "2026-11-23T11:07:44+00:00",
             "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-            "actual_timestamp": 1795432020,
-            "actual_timestamp_iso": "2026-11-23T11:07:00+00:00",
-            "price": 1.5323,
-            "change_pct": -0.8091662351113384
+            "censored": true,
+            "censor_reason": "no_fresh_close_near_target"
           },
           "4h": {
-            "available": true,
+            "available": false,
             "target_timestamp": 1795439264,
             "target_timestamp_iso": "2026-11-23T13:07:44+00:00",
             "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-            "actual_timestamp": 1795439220,
-            "actual_timestamp_iso": "2026-11-23T13:07:00+00:00",
-            "price": 1.5484,
-            "change_pct": 0.23303987571206938
+            "censored": true,
+            "censor_reason": "no_fresh_close_near_target"
           }
         },
-        "mfe_pct": 0.23303987571206938,
-        "mfe_timestamp": 1795424880,
-        "mfe_timestamp_iso": "2026-11-23T09:08:00+00:00",
-        "mae_pct": -0.8091662351113384,
-        "mae_timestamp": 1795431660,
-        "mae_timestamp_iso": "2026-11-23T11:01:00+00:00",
-        "four_hour_window_reliable": true,
+        "mfe_pct": null,
+        "mfe_timestamp": null,
+        "mfe_timestamp_iso": null,
+        "mae_pct": null,
+        "mae_timestamp": null,
+        "mae_timestamp_iso": null,
+        "four_hour_window_reliable": false,
         "four_hour_window_diagnostics": {
-          "reason": "complete",
-          "observed_candles": 240,
-          "expected_candles": 240,
+          "reason": "no_candles",
+          "observed_candles": 0,
           "internal_gap_count": 0,
-          "max_gap_seconds": 0,
-          "coverage_pct": 100.0
+          "coverage_pct": 0.0
         },
         "excursion_basis": "1m_closes_only",
         "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED"
@@ -26355,19 +26343,18 @@
           "window_start_timestamp_iso": "2026-11-23T09:07:44+00:00",
           "window_end_timestamp": 1795439264,
           "window_end_timestamp_iso": "2026-11-23T13:07:44+00:00",
-          "available": true,
-          "censored": false,
-          "window_reliable": true,
+          "available": false,
+          "censored": true,
+          "window_reliable": false,
           "window_diagnostics": {
-            "reason": "complete",
-            "observed_candles": 240,
-            "expected_candles": 240,
+            "reason": "no_candles",
+            "observed_candles": 0,
             "internal_gap_count": 0,
-            "max_gap_seconds": 0,
-            "coverage_pct": 100.0
+            "coverage_pct": 0.0
           },
           "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-          "hit": false
+          "hit": null,
+          "censor_reason": "no_candles"
         },
         "+2%": {
           "threshold_pct": 2.0,
@@ -26375,19 +26362,18 @@
           "window_start_timestamp_iso": "2026-11-23T09:07:44+00:00",
           "window_end_timestamp": 1795439264,
           "window_end_timestamp_iso": "2026-11-23T13:07:44+00:00",
-          "available": true,
-          "censored": false,
-          "window_reliable": true,
+          "available": false,
+          "censored": true,
+          "window_reliable": false,
           "window_diagnostics": {
-            "reason": "complete",
-            "observed_candles": 240,
-            "expected_candles": 240,
+            "reason": "no_candles",
+            "observed_candles": 0,
             "internal_gap_count": 0,
-            "max_gap_seconds": 0,
-            "coverage_pct": 100.0
+            "coverage_pct": 0.0
           },
           "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-          "hit": false
+          "hit": null,
+          "censor_reason": "no_candles"
         },
         "+5%": {
           "threshold_pct": 5.0,
@@ -26395,19 +26381,18 @@
           "window_start_timestamp_iso": "2026-11-23T09:07:44+00:00",
           "window_end_timestamp": 1795439264,
           "window_end_timestamp_iso": "2026-11-23T13:07:44+00:00",
-          "available": true,
-          "censored": false,
-          "window_reliable": true,
+          "available": false,
+          "censored": true,
+          "window_reliable": false,
           "window_diagnostics": {
-            "reason": "complete",
-            "observed_candles": 240,
-            "expected_candles": 240,
+            "reason": "no_candles",
+            "observed_candles": 0,
             "internal_gap_count": 0,
-            "max_gap_seconds": 0,
-            "coverage_pct": 100.0
+            "coverage_pct": 0.0
           },
           "source": "NOBITEX_UDF_1M_CLOSE_ALIGNED",
-          "hit": false
+          "hit": null,
+          "censor_reason": "no_candles"
         }
       }
     },
@@ -27301,52 +27286,52 @@
     "FAST": {
       "signals": 126,
       "available": {
-        "5m": 6,
-        "15m": 6,
-        "30m": 6,
-        "1h": 6,
-        "2h": 6,
-        "4h": 6
+        "5m": 5,
+        "15m": 5,
+        "30m": 5,
+        "1h": 5,
+        "2h": 5,
+        "4h": 5
       },
       "avg_change_pct": {
-        "5m": 0.1912373440892643,
-        "15m": 0.19310120750535217,
-        "30m": 0.11714877329973228,
-        "1h": 0.11248911475950772,
-        "2h": 0.3935538255195344,
-        "4h": 0.18418479656658873
+        "5m": 0.1828768377647033,
+        "15m": 0.1851134738640087,
+        "30m": 0.09397055281726485,
+        "1h": 0.08837896256899538,
+        "2h": 0.634097837645709,
+        "4h": 0.1744137807374926
       },
       "median_change_pct": {
-        "5m": 0.21918934237348858,
-        "15m": 0.21918934237348858,
-        "30m": 0.1703055222043003,
-        "1h": 0.1703055222043003,
-        "2h": 0.11691795264776986,
-        "4h": -0.11175195933705824
+        "5m": 0.20533880903490778,
+        "15m": 0.20533880903490778,
+        "30m": 0.13527223537369285,
+        "1h": 0.13527223537369285,
+        "2h": 0.5315880860157478,
+        "4h": -0.45654379438618586
       },
       "positive_rate_pct": {
-        "5m": 83.33333333333334,
-        "15m": 83.33333333333334,
-        "30m": 66.66666666666666,
-        "1h": 66.66666666666666,
-        "2h": 50.0,
-        "4h": 50.0
+        "5m": 80.0,
+        "15m": 80.0,
+        "30m": 60.0,
+        "1h": 60.0,
+        "2h": 60.0,
+        "4h": 40.0
       },
-      "mfe_avg_pct": 0.8493919513133754,
-      "mae_avg_pct": -0.6880209629303421,
+      "mfe_avg_pct": 0.9726623664336366,
+      "mae_avg_pct": -0.6637919084941428,
       "threshold_hits": {
         "+1%": 1,
         "+2%": 1,
         "+5%": 0
       },
       "threshold_samples": {
-        "+1%": 6,
-        "+2%": 6,
-        "+5%": 6
+        "+1%": 5,
+        "+2%": 5,
+        "+5%": 5
       },
       "threshold_hit_rate_pct": {
-        "+1%": 16.666666666666664,
-        "+2%": 16.666666666666664,
+        "+1%": 20.0,
+        "+2%": 20.0,
         "+5%": 0.0
       }
     },
